@@ -1,0 +1,113 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Elegant gradient for main shape -->
+    <linearGradient id="mainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#764ba2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f093fb;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Accent gradient -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Soft glow effect -->
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Drop shadow -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="0" dy="8" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Main rounded square with shadow -->
+  <g filter="url(#dropShadow)">
+    <rect x="112" y="112" width="800" height="800" rx="180" fill="url(#mainGradient)"/>
+  </g>
+  
+  <!-- Subtle inner border -->
+  <rect x="112" y="112" width="800" height="800" rx="180" fill="none" stroke="white" stroke-width="3" opacity="0.3"/>
+  
+  <!-- Decorative sound wave rings -->
+  <g opacity="0.15" stroke="white" fill="none" stroke-width="4">
+    <circle cx="512" cy="512" r="280"/>
+    <circle cx="512" cy="512" r="320"/>
+    <circle cx="512" cy="512" r="360"/>
+  </g>
+  
+  <!-- Central music note with glow -->
+  <g filter="url(#softGlow)">
+    <!-- Large treble clef inspired design -->
+    <path d="M 480 300 Q 520 280, 540 300 Q 560 320, 560 360 L 560 620 Q 560 660, 530 680 Q 500 700, 470 680 Q 440 660, 440 620 Q 440 580, 470 560 Q 500 540, 530 560 L 530 380 Q 530 340, 500 320 Q 480 310, 480 300 Z" 
+          fill="white" opacity="0.95"/>
+    
+    <!-- Musical note head -->
+    <ellipse cx="495" cy="620" rx="45" ry="35" fill="white" transform="rotate(-20 495 620)" opacity="0.95"/>
+    
+    <!-- Staff lines -->
+    <g opacity="0.85">
+      <rect x="300" y="450" width="424" height="5" rx="2" fill="white"/>
+      <rect x="300" y="490" width="424" height="5" rx="2" fill="white"/>
+      <rect x="300" y="530" width="424" height="5" rx="2" fill="white"/>
+      <rect x="300" y="570" width="424" height="5" rx="2" fill="white"/>
+      <rect x="300" y="610" width="424" height="5" rx="2" fill="white"/>
+    </g>
+  </g>
+  
+  <!-- Sharp symbol in corner -->
+  <g transform="translate(720, 240)" filter="url(#softGlow)">
+    <rect x="0" y="0" width="24" height="140" rx="4" fill="url(#accentGradient)"/>
+    <rect x="48" y="0" width="24" height="140" rx="4" fill="url(#accentGradient)"/>
+    <rect x="-12" y="35" width="96" height="20" rx="4" fill="url(#accentGradient)"/>
+    <rect x="-12" y="85" width="96" height="20" rx="4" fill="url(#accentGradient)"/>
+  </g>
+  
+  <!-- Frequency bar visualization -->
+  <g transform="translate(280, 720)" opacity="0.7">
+    <rect x="0" y="0" width="14" height="80" rx="7" fill="url(#accentGradient)"/>
+    <rect x="28" y="-20" width="14" height="100" rx="7" fill="url(#accentGradient)"/>
+    <rect x="56" y="-40" width="14" height="120" rx="7" fill="url(#accentGradient)"/>
+    <rect x="84" y="-30" width="14" height="110" rx="7" fill="url(#accentGradient)"/>
+    <rect x="112" y="-10" width="14" height="90" rx="7" fill="url(#accentGradient)"/>
+    <rect x="140" y="-50" width="14" height="130" rx="7" fill="url(#accentGradient)"/>
+    <rect x="168" y="-25" width="14" height="105" rx="7" fill="url(#accentGradient)"/>
+    <rect x="196" y="-15" width="14" height="95" rx="7" fill="url(#accentGradient)"/>
+  </g>
+  
+  <!-- Mirror frequency bars on right -->
+  <g transform="translate(530, 720)" opacity="0.7">
+    <rect x="0" y="-15" width="14" height="95" rx="7" fill="url(#accentGradient)"/>
+    <rect x="28" y="-25" width="14" height="105" rx="7" fill="url(#accentGradient)"/>
+    <rect x="56" y="-50" width="14" height="130" rx="7" fill="url(#accentGradient)"/>
+    <rect x="84" y="-10" width="14" height="90" rx="7" fill="url(#accentGradient)"/>
+    <rect x="112" y="-30" width="14" height="110" rx="7" fill="url(#accentGradient)"/>
+    <rect x="140" y="-40" width="14" height="120" rx="7" fill="url(#accentGradient)"/>
+    <rect x="168" y="-20" width="14" height="100" rx="7" fill="url(#accentGradient)"/>
+    <rect x="196" y="0" width="14" height="80" rx="7" fill="url(#accentGradient)"/>
+  </g>
+  
+  <!-- Sparkle accents -->
+  <g fill="white" opacity="0.6">
+    <circle cx="240" cy="240" r="8"/>
+    <circle cx="784" cy="260" r="6"/>
+    <circle cx="220" cy="784" r="10"/>
+    <circle cx="260" cy="300" r="5"/>
+    <circle cx="764" cy="740" r="7"/>
+  </g>
+</svg>

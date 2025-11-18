@@ -14,7 +14,7 @@
     "package-win": "npm run build && electron-builder build --win --x64"
   },
   "build": {
-    "productName": "My Cool Software",
+    "productName": "Bass Sharpener",
     "appId": "io.github.nateshmbhat.sampleSvelteProject",
     "extraResources": [
       {
@@ -91,8 +91,10 @@
     "electron": "^28.2.3",
     "electron-builder": "^24.9.1",
     "electron-reload": "^1.5.0",
+    "png2icons": "^2.0.1",
     "rollup": "^2.32.1",
     "rollup-plugin-svelte": "^6.1.0",
+    "sharp": "^0.34.5",
     "svelte": "^3.0.0",
     "svelte-check": "^1.0.0",
     "svelte-preprocess": "^4.0.0",

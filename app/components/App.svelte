@@ -3,8 +3,21 @@
 
   const noteDetector = new NoteDetector();
   let currentNote = '';
-  const allNotes = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
-  let fixedNote = 'A';
+  const allNotes = [
+    'C',
+    'C#',
+    'D',
+    'D#',
+    'E',
+    'F',
+    'F#',
+    'G',
+    'G#',
+    'A',
+    'A#',
+    'B',
+  ];
+  let fixedNote = 'C';
   let matchStartTime: number | null = null;
   let sustainTimeout: ReturnType<typeof setTimeout> | null = null;
 
@@ -14,7 +27,7 @@
   // Listen for sound events
   noteDetector.addEventListener('noteDetector.soundEvent', (e: any) => {
     const { noteText } = e.detail;
-    currentNote = noteText.replace('#', ''); // Remove sharp for cleaner display
+    currentNote = noteText;
     console.log('Detected Note:', currentNote);
 
     // Check if detected note matches the fixed note
@@ -29,7 +42,7 @@
           playBeep();
           randomizeNote();
           matchStartTime = null;
-        }, 3000);
+        }, 2000);
       }
     } else {
       // Note doesn't match, reset tracking
@@ -116,8 +129,8 @@
 
   <!-- Controls at the bottom -->
   <div class="controls">
-    <button on:click={startDetection}>Start</button>
-    <button on:click={stopDetection}>Stop</button>
+    <button on:click={startDetection}> Start </button>
+    <button on:click={stopDetection}> Stop </button>
   </div>
 </main>
 
@@ -150,12 +163,12 @@
     display: flex;
     justify-content: space-evenly;
     width: 100%;
-    gap: 1rem;
+    gap: 0.5rem;
     margin: 1rem 0;
   }
 
   .note-item {
-    font-size: 3rem;
+    font-size: 2rem;
     font-weight: bold;
     color: #666;
     text-align: center;
@@ -172,22 +185,33 @@
     gap: 1rem;
     margin: 0;
     position: relative;
-    z-index: 10;
+    z-index: 1000;
+    pointer-events: auto;
   }
 
   button {
     padding: 1rem 2rem;
-    font-size: 1rem;
-    border: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: 2px solid #4a4a4a;
     border-radius: 8px;
     background-color: #2a2a2a;
     color: white;
     cursor: pointer;
-    transition: background-color 0.2s;
+    transition: all 0.2s;
     pointer-events: auto;
+    position: relative;
+    z-index: 1001;
+    user-select: none;
+    -webkit-app-region: no-drag;
   }
 
   button:hover {
     background-color: #3a3a3a;
+  }
+
+  button:active {
+    background-color: #4a4a4a;
+    transform: scale(0.98);
   }
 </style>
