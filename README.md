@@ -8,18 +8,18 @@ A simple Electron application that helps you practice identifying the notes you 
 
 ## How to Install
 
-Download the latest release from here.
+Download the latest release from [here](https://github.com/makinteract/bass-sharpener-note-detector/releases). Currently, only the macOS (ARM) version is available. For Linux or Windows, build your own version with the instructions below.
 
 ## How to Build
 
-If you want to develop this app, install dependencies and test your app with
+If you want to develop this app, install dependencies and test your app with:
 
 ```sh
 npm i
 npm run dev
 ```
 
-To deploy, use
+To deploy, use:
 
 ```sh
 npm run package
