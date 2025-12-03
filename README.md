@@ -1,38 +1,32 @@
+# Bass-Sharpener Note Detector
+
+A simple Electron application that helps you practice identifying the notes you are playing on a bass guitar.
+
 <p align="center">
-<img src="./resources/icon_flat.png" align="center">
+<img src="./resources/main.png" align="center">
 </p>
 
-<h1 align="center">svelte-electron-ts-starter</h1>
+## How to Install
 
-This is a boiler plate starter pack when starting an electron project which uses svelte with typescript
+Download the latest release from here.
 
-## Why this starter pack :
+## How to Build
 
-- Packed with latest svelte and rollup plugin configurations 🎒
-- Fast Auto reload of electron app when source files change.⚡
-- Typescript support for both `main` electron process and `renderer` processes 🥳🥳
-- Provides the required npm scripts and folder structure for simple to complex projects.
-- Hassle free package process 📦 to package your cool app for `mac` , `linux` and `windows`
+If you want to develop this app, install dependencies and test your app with
 
-## Developing
+```sh
+npm i
+npm run dev
+```
 
-Clone the repo, and install dependencies with `npm install`. Then `npm run dev` to build the app and `npm start` to open it.
+To deploy, use
 
-## Building
+```sh
+npm run package
+```
 
-`npm run build` creates a production version of the app, which can then be run with `npm start`. Instructions on creating a standalone executable to follow.
+## License and Credits
 
-## Packaging 
-- Run `npm run package-linux` to build the linux installer
-- Run `npm run package-win` to build for windows 
-- Run `npm run package-all` to build for mac , linux and windows
+MIT license.
 
-<br>
-
----
-<br>
-
-## Other Works
-- Check out my [electron-react-typescript](https://github.com/nateshmbhat/electron-react-ts-starter) starter pack.
-
-- [svelte-ace library](https://github.com/nateshmbhat/svelte-ace) for embedding the best code editor in your app.
+Made by MAKinteract with ♥️
